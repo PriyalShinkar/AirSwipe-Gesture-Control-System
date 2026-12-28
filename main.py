@@ -1,4 +1,13 @@
-# Imports
+# AirSwipe — Diploma final-year group project (2024)
+#
+# This file incorporates code from Gesture-Controlled-Virtual-Mouse
+# by Viral Doshi and contributors.
+#
+# Original repository:
+# https://github.com/Viral-Doshi/Gesture-Controlled-Virtual-Mouse
+#
+# Upstream license: GNU General Public License v3.0 (GPL-3.0).
+# Local modifications and their attribution are pending review.
 
 
 import cv2
