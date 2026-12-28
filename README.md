@@ -1,53 +1,49 @@
 # AirSwipe
 
-AirSwipe is a gesture-controlled desktop automation system that enables cursor control, scrolling, presentation navigation, copy-paste operations, zooming, brightness adjustment, and volume control through real-time hand tracking.
+AirSwipe is a gesture-controlled desktop automation system developed as a four-member Diploma in Information Technology final-year group project (2024).
+
+The project incorporates existing open-source gesture-control code and demonstrates webcam-based interaction with desktop applications.
 
 ## Overview
 
-The project uses computer vision and hand landmark detection to recognize predefined gestures and map them to system actions. By eliminating the need for traditional input devices for certain tasks, AirSwipe demonstrates how gesture recognition can be applied to improve accessibility, productivity, and human-computer interaction.
+AirSwipe uses computer vision and hand landmark detection to recognise predefined gestures and map them to desktop actions.
 
 ## Features
 
-* Cursor movement using hand gestures
-* Gesture-based scrolling
-* PowerPoint slide navigation
-* Copy and paste actions
-* Zoom controls
-* Window minimize and maximize functionality
-* System volume control
-* System brightness control
-* Interactive launcher dashboard for accessing different gesture modules
+- Cursor movement and scrolling
+- PowerPoint slide navigation
+- Copy and paste actions
+- Zoom controls
+- Window minimisation and maximisation
+- System volume and brightness controls
+- Centralised launcher for gesture-control modules
 
 ## Technologies Used
 
-* Python
-* OpenCV
-* MediaPipe
-* PyAutoGUI
-* Tkinter
-* PyCAW
+- Python
+- OpenCV
+- MediaPipe
+- PyAutoGUI
+- Tkinter
+- PyCAW
 
 ## How It Works
 
-AirSwipe uses MediaPipe's hand tracking capabilities to detect hand landmarks in real time through a webcam feed. These landmarks are processed to identify specific gestures, which are then mapped to corresponding desktop actions such as scrolling, clicking, zooming, navigating presentations, or controlling system settings.
-
-The project is divided into multiple modules, allowing different gesture-based functionalities to be launched independently through a centralized dashboard.
+The system uses MediaPipe to detect hand landmarks through a webcam. These landmarks are processed to recognise gestures and map them to desktop actions. Individual gesture-control modules can be accessed through a centralised dashboard.
 
 ## Demo
 
-A demonstration video is included in this repository, showcasing the different gesture-based controls implemented in the project.
-A demonstration of the project can be viewed here:
+[Watch the project demonstration](https://drive.google.com/file/d/1aTF7ULsItt7P0hDyj4zzW-5Y45fy-zum/view?usp=sharing)
 
-**Google Drive Link**:
-https://drive.google.com/file/d/1aTF7ULsItt7P0hDyj4zzW-5Y45fy-zum/view?usp=sharing
+## Acknowledgements and Attribution
+
+The gesture-controller code in `main.py` is based on the open-source [Gesture-Controlled-Virtual-Mouse](https://github.com/Viral-Doshi/Gesture-Controlled-Virtual-Mouse) project by Viral Doshi and contributors, distributed under the GNU General Public License v3.0.
+
+Credit for the underlying implementation belongs to the original authors. AirSwipe is a group academic project, not an independently developed implementation of the underlying gesture controller.
 
 ## Future Improvements
 
-* Support for additional custom gestures
-* Improved gesture accuracy and stability
-* Cross-platform compatibility enhancements
-* Gesture customization through a settings interface
-* Integration with more desktop applications
-
-```
-```
+- Custom gesture support
+- Improved recognition accuracy and stability
+- Cross-platform compatibility
+- Gesture customisation through a settings interface
